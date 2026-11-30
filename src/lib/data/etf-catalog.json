@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-27T19:35:50.166Z",
-  "count": 1795,
+  "updatedAt": "2026-11-30T23:34:39.987Z",
+  "count": 1797,
   "etfs": [
     {
       "code": "158000.SZ",
@@ -1149,6 +1149,13 @@
       "family": "crossborder",
       "boardName": "跨境",
       "subBoardName": "港股"
+    },
+    {
+      "code": "159092.SZ",
+      "name": "家电ETF工银",
+      "family": "hangye",
+      "boardName": "行业",
+      "subBoardName": "消费"
     },
     {
       "code": "159093.SZ",
@@ -11014,6 +11021,13 @@
       "subBoardName": "红利低波"
     },
     {
+      "code": "563110.SH",
+      "name": "红利增长ETF华夏",
+      "family": "broad",
+      "boardName": "宽基",
+      "subBoardName": "红利低波"
+    },
+    {
       "code": "563130.SH",
       "name": "红利增长ETF财通",
       "family": "broad",
@@ -11204,7 +11218,7 @@
     },
     {
       "code": "563620.SH",
-      "name": "全指现金流ETF兴业",
+      "name": "现金流ETF兴业",
       "family": "money",
       "boardName": "货币",
       "subBoardName": "货币"
