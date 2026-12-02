@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T23:34:39.987Z",
-  "count": 1797,
+  "updatedAt": "2026-12-02T08:10:54.051Z",
+  "count": 1801,
   "etfs": [
     {
       "code": "158000.SZ",
@@ -197,6 +197,13 @@
       "family": "commodity",
       "boardName": "商品",
       "subBoardName": "能源化工"
+    },
+    {
+      "code": "158033.SZ",
+      "name": "价值ETF银华",
+      "family": "broad",
+      "boardName": "宽基",
+      "subBoardName": "红利低波"
     },
     {
       "code": "158036.SZ",
@@ -526,6 +533,13 @@
       "family": "broad",
       "boardName": "宽基",
       "subBoardName": "创业板"
+    },
+    {
+      "code": "158118.SZ",
+      "name": "华泰柏瑞国证粮食产业ETF",
+      "family": "broad",
+      "boardName": "宽基",
+      "subBoardName": "规模指数"
     },
     {
       "code": "158900.SZ",
@@ -9965,7 +9979,7 @@
     },
     {
       "code": "561080.SH",
-      "name": "全指现金流ETF华安",
+      "name": "自由现金流ETF华安",
       "family": "money",
       "boardName": "货币",
       "subBoardName": "货币"
@@ -10683,6 +10697,13 @@
       "family": "hangye",
       "boardName": "行业",
       "subBoardName": "金融"
+    },
+    {
+      "code": "562410.SH",
+      "name": "卫星ETF鑫元",
+      "family": "other",
+      "boardName": "其他",
+      "subBoardName": "其他"
     },
     {
       "code": "562420.SH",
@@ -12549,6 +12570,13 @@
     {
       "code": "589900.SH",
       "name": "科创综指ETF博时",
+      "family": "broad",
+      "boardName": "宽基",
+      "subBoardName": "科创板"
+    },
+    {
+      "code": "589910.SH",
+      "name": "科创半导体ETF易方达",
       "family": "broad",
       "boardName": "宽基",
       "subBoardName": "科创板"
