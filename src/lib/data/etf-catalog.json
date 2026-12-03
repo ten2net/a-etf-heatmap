@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T08:10:54.051Z",
-  "count": 1801,
+  "updatedAt": "2026-12-03T12:48:04.930Z",
+  "count": 1804,
   "etfs": [
     {
       "code": "158000.SZ",
@@ -533,6 +533,20 @@
       "family": "broad",
       "boardName": "宽基",
       "subBoardName": "创业板"
+    },
+    {
+      "code": "158115.SZ",
+      "name": "创业板电池ETF南方",
+      "family": "broad",
+      "boardName": "宽基",
+      "subBoardName": "创业板"
+    },
+    {
+      "code": "158116.SZ",
+      "name": "机器人ETF华泰柏瑞",
+      "family": "hangye",
+      "boardName": "行业",
+      "subBoardName": "科技"
     },
     {
       "code": "158118.SZ",
@@ -6623,6 +6637,13 @@
       "family": "hangye",
       "boardName": "行业",
       "subBoardName": "消费"
+    },
+    {
+      "code": "512440.SH",
+      "name": "化工ETF华安",
+      "family": "commodity",
+      "boardName": "商品",
+      "subBoardName": "能源化工"
     },
     {
       "code": "512450.SH",
