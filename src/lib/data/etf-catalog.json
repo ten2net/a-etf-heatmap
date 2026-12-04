@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T12:48:04.930Z",
-  "count": 1804,
+  "updatedAt": "2026-12-04T19:21:43.711Z",
+  "count": 1805,
   "etfs": [
     {
       "code": "158000.SZ",
@@ -10613,6 +10613,13 @@
       "family": "broad",
       "boardName": "宽基",
       "subBoardName": "中证A系列"
+    },
+    {
+      "code": "562190.SH",
+      "name": "工业有色ETF中银证券",
+      "family": "hangye",
+      "boardName": "行业",
+      "subBoardName": "金融"
     },
     {
       "code": "562200.SH",
