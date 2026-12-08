@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T23:58:08.290Z",
-  "count": 1805,
+  "updatedAt": "2026-12-08T22:00:57.433Z",
+  "count": 1808,
   "etfs": [
     {
       "code": "158000.SZ",
@@ -9271,6 +9271,13 @@
       "subBoardName": "港股"
     },
     {
+      "code": "526120.SH",
+      "name": "香港科技ETF兴全",
+      "family": "crossborder",
+      "boardName": "跨境",
+      "subBoardName": "港股"
+    },
+    {
       "code": "530000.SH",
       "name": "上证50ETF天弘",
       "family": "broad",
@@ -11196,6 +11203,13 @@
       "subBoardName": "货币"
     },
     {
+      "code": "563420.SH",
+      "name": "A500成长ETF易方达",
+      "family": "broad",
+      "boardName": "宽基",
+      "subBoardName": "中证A系列"
+    },
+    {
       "code": "563500.SH",
       "name": "A500ETF华宝",
       "family": "broad",
@@ -11330,7 +11344,7 @@
     },
     {
       "code": "563760.SH",
-      "name": "全指现金流ETF中银",
+      "name": "现金流ETF中银",
       "family": "money",
       "boardName": "货币",
       "subBoardName": "货币"
@@ -12458,6 +12472,13 @@
     {
       "code": "589560.SH",
       "name": "科创人工智能ETF汇添富",
+      "family": "broad",
+      "boardName": "宽基",
+      "subBoardName": "科创板"
+    },
+    {
+      "code": "589570.SH",
+      "name": "科创100ETF东财",
       "family": "broad",
       "boardName": "宽基",
       "subBoardName": "科创板"
