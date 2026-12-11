@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T01:02:51.624Z",
-  "count": 1808,
+  "updatedAt": "2026-12-11T03:45:10.367Z",
+  "count": 1809,
   "etfs": [
     {
       "code": "158000.SZ",
@@ -7638,6 +7638,13 @@
       "family": "hangye",
       "boardName": "行业",
       "subBoardName": "科技"
+    },
+    {
+      "code": "515240.SH",
+      "name": "电网设备ETF华安",
+      "family": "other",
+      "boardName": "其他",
+      "subBoardName": "其他"
     },
     {
       "code": "515250.SH",
