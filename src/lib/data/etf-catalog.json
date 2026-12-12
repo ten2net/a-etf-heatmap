@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T03:45:10.367Z",
-  "count": 1809,
+  "updatedAt": "2026-12-12T03:38:22.835Z",
+  "count": 1810,
   "etfs": [
     {
       "code": "158000.SZ",
@@ -6234,7 +6234,7 @@
     },
     {
       "code": "511580.SH",
-      "name": "国债政金债ETF招商",
+      "name": "国债ETF招商",
       "family": "bond",
       "boardName": "债券",
       "subBoardName": "利率债"
@@ -11215,6 +11215,13 @@
       "family": "broad",
       "boardName": "宽基",
       "subBoardName": "中证A系列"
+    },
+    {
+      "code": "563460.SH",
+      "name": "航运ETF易方达",
+      "family": "hangye",
+      "boardName": "行业",
+      "subBoardName": "交通运输"
     },
     {
       "code": "563500.SH",
