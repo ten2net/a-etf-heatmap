@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T03:38:22.835Z",
-  "count": 1810,
+  "updatedAt": "2026-12-15T07:53:17.689Z",
+  "count": 1812,
   "etfs": [
     {
       "code": "158000.SZ",
@@ -10860,6 +10860,13 @@
       "subBoardName": "中证2000"
     },
     {
+      "code": "562670.SH",
+      "name": "电网设备ETF鹏华",
+      "family": "other",
+      "boardName": "其他",
+      "subBoardName": "其他"
+    },
+    {
       "code": "562690.SH",
       "name": "养殖ETF华夏",
       "family": "hangye",
@@ -11215,6 +11222,13 @@
       "family": "broad",
       "boardName": "宽基",
       "subBoardName": "中证A系列"
+    },
+    {
+      "code": "563450.SH",
+      "name": "航运ETF博时",
+      "family": "hangye",
+      "boardName": "行业",
+      "subBoardName": "交通运输"
     },
     {
       "code": "563460.SH",
