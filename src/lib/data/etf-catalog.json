@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T19:59:49.698Z",
-  "count": 1812,
+  "updatedAt": "2026-12-17T16:48:22.828Z",
+  "count": 1813,
   "etfs": [
     {
       "code": "158000.SZ",
@@ -512,6 +512,13 @@
       "family": "hangye",
       "boardName": "行业",
       "subBoardName": "新能源"
+    },
+    {
+      "code": "158108.SZ",
+      "name": "创业板电池ETF易方达",
+      "family": "broad",
+      "boardName": "宽基",
+      "subBoardName": "创业板"
     },
     {
       "code": "158109.SZ",
