@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T16:48:22.828Z",
-  "count": 1813,
+  "updatedAt": "2026-12-18T16:26:59.797Z",
+  "count": 1817,
   "etfs": [
     {
       "code": "158000.SZ",
@@ -486,6 +486,13 @@
       "subBoardName": "创业板"
     },
     {
+      "code": "158093.SZ",
+      "name": "机器人ETF光大",
+      "family": "hangye",
+      "boardName": "行业",
+      "subBoardName": "科技"
+    },
+    {
       "code": "158096.SZ",
       "name": "红利质量ETF广发",
       "family": "broad",
@@ -542,6 +549,13 @@
       "subBoardName": "创业板"
     },
     {
+      "code": "158112.SZ",
+      "name": "创业板软件ETF广发",
+      "family": "broad",
+      "boardName": "宽基",
+      "subBoardName": "创业板"
+    },
+    {
       "code": "158115.SZ",
       "name": "创业板电池ETF南方",
       "family": "broad",
@@ -561,6 +575,20 @@
       "family": "broad",
       "boardName": "宽基",
       "subBoardName": "规模指数"
+    },
+    {
+      "code": "158122.SZ",
+      "name": "创业板金融科技ETF易方达",
+      "family": "broad",
+      "boardName": "宽基",
+      "subBoardName": "创业板"
+    },
+    {
+      "code": "158131.SZ",
+      "name": "A500成长ETF广发",
+      "family": "broad",
+      "boardName": "宽基",
+      "subBoardName": "中证A系列"
     },
     {
       "code": "158900.SZ",
