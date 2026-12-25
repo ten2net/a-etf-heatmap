@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T17:24:46.549Z",
-  "count": 1821,
+  "updatedAt": "2026-12-25T17:19:14.834Z",
+  "count": 1825,
   "etfs": [
     {
       "code": "158000.SZ",
@@ -600,6 +600,13 @@
     {
       "code": "158136.SZ",
       "name": "科创创业半导体ETF华宝",
+      "family": "broad",
+      "boardName": "宽基",
+      "subBoardName": "创业板"
+    },
+    {
+      "code": "158137.SZ",
+      "name": "创业板软件ETF华泰柏瑞",
       "family": "broad",
       "boardName": "宽基",
       "subBoardName": "创业板"
@@ -7794,6 +7801,13 @@
       "subBoardName": "科技"
     },
     {
+      "code": "515430.SH",
+      "name": "红利100ETF国联安",
+      "family": "broad",
+      "boardName": "宽基",
+      "subBoardName": "红利低波"
+    },
+    {
       "code": "515440.SH",
       "name": "A股ETF南方",
       "family": "other",
@@ -8800,6 +8814,13 @@
       "family": "commodity",
       "boardName": "商品",
       "subBoardName": "贵金属"
+    },
+    {
+      "code": "517410.SH",
+      "name": "算力ETF永赢",
+      "family": "other",
+      "boardName": "其他",
+      "subBoardName": "其他"
     },
     {
       "code": "517520.SH",
@@ -10701,6 +10722,13 @@
     {
       "code": "562220.SH",
       "name": "电网设备ETF富国",
+      "family": "other",
+      "boardName": "其他",
+      "subBoardName": "其他"
+    },
+    {
+      "code": "562250.SH",
+      "name": "电网设备ETF博时",
       "family": "other",
       "boardName": "其他",
       "subBoardName": "其他"
