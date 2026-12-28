@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T17:19:14.834Z",
-  "count": 1825,
+  "updatedAt": "2026-12-28T20:59:58.079Z",
+  "count": 1828,
   "etfs": [
     {
       "code": "158000.SZ",
@@ -444,6 +444,13 @@
       "subBoardName": "创业板"
     },
     {
+      "code": "158080.SZ",
+      "name": "云计算ETF大成",
+      "family": "hangye",
+      "boardName": "行业",
+      "subBoardName": "科技"
+    },
+    {
       "code": "158081.SZ",
       "name": "创业板电池ETF永赢",
       "family": "broad",
@@ -589,6 +596,13 @@
       "family": "broad",
       "boardName": "宽基",
       "subBoardName": "中证A系列"
+    },
+    {
+      "code": "158133.SZ",
+      "name": "自由现金流ETF天弘",
+      "family": "money",
+      "boardName": "货币",
+      "subBoardName": "货币"
     },
     {
       "code": "158135.SZ",
@@ -8762,6 +8776,13 @@
     {
       "code": "517250.SH",
       "name": "智能驾驶ETF易方达",
+      "family": "other",
+      "boardName": "其他",
+      "subBoardName": "其他"
+    },
+    {
+      "code": "517290.SH",
+      "name": "智能驾驶ETF永赢",
       "family": "other",
       "boardName": "其他",
       "subBoardName": "其他"
