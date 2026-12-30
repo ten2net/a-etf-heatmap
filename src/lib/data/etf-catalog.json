@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T18:13:50.564Z",
-  "count": 1828,
+  "updatedAt": "2026-12-30T17:53:52.406Z",
+  "count": 1832,
   "etfs": [
     {
       "code": "158000.SZ",
@@ -10867,6 +10867,13 @@
       "subBoardName": "资源"
     },
     {
+      "code": "562490.SH",
+      "name": "电网设备ETF银华",
+      "family": "other",
+      "boardName": "其他",
+      "subBoardName": "其他"
+    },
+    {
       "code": "562500.SH",
       "name": "机器人ETF华夏",
       "family": "hangye",
@@ -11324,6 +11331,13 @@
     {
       "code": "563420.SH",
       "name": "A500成长ETF易方达",
+      "family": "broad",
+      "boardName": "宽基",
+      "subBoardName": "中证A系列"
+    },
+    {
+      "code": "563430.SH",
+      "name": "A500成长ETF华夏",
       "family": "broad",
       "boardName": "宽基",
       "subBoardName": "中证A系列"
@@ -12036,6 +12050,13 @@
       "subBoardName": "创业板"
     },
     {
+      "code": "588620.SH",
+      "name": "科创创业半导体ETF华夏",
+      "family": "broad",
+      "boardName": "宽基",
+      "subBoardName": "创业板"
+    },
+    {
       "code": "588660.SH",
       "name": "科创创业50ETF兴银",
       "family": "broad",
@@ -12591,6 +12612,13 @@
     {
       "code": "589520.SH",
       "name": "科创人工智能ETF华宝",
+      "family": "broad",
+      "boardName": "宽基",
+      "subBoardName": "科创板"
+    },
+    {
+      "code": "589530.SH",
+      "name": "科创200ETF南方",
       "family": "broad",
       "boardName": "宽基",
       "subBoardName": "科创板"
